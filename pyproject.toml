@@ -20,10 +20,10 @@ test = [
     "pytest==9.2.0",
 ]
 lint = [
-    "mypy==2.4.1",
+    "mypy==2.5.0",
     "pip-audit==2.10.1",
-    "ruff==0.17.7",
-    "semgrep==1.189.0",
+    "ruff==0.17.8",
+    "semgrep==1.190.0",
 ]
 [project.scripts]
 arrow = "arrow.runner:main"
